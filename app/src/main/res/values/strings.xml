@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sky Ward</string>
+    <string name="welcome_title">Welcome to Sky Ward</string>
+    <string name="points">Points</string>
+    <string name="flight_data">Flight Data</string>
+    <string name="quiz_stats">Quiz &amp; Stats</string>
+    <string name="game">Game</string>
+    <string name="shop">Shop</string>
+    <string name="encyclopedia">Encyclopedia</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="cash_out">Cash Out</string>
+    <string name="live_data">LIVE DATA</string>
+    <string name="mock_data">MOCK DATA</string>
+</resources>
