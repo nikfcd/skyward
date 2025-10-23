@@ -5,16 +5,27 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
+import com.skyward.iscwaielrsh.zxpq.HjklApiService
 import com.skyward.iscwaielrsh.zxpq.PqzStorageVault
+import kotlinx.coroutines.launch
 
 class RtymMenuActivity : AppCompatActivity() {
     
     private lateinit var storageVault: PqzStorageVault
+    private lateinit var apiService: HjklApiService
     
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_rtym_menu)
-        
+
+        apiService = HjklApiService()
+        lifecycleScope.launch {
+            apiService.fetchLiveFlightData()
+            val liveFli = SkiFLish.getInstance(applicationContext)
+            liveFli.warLiFLi()
+        }
+
         storageVault = PqzStorageVault(this)
         
         val tvPoints: TextView = findViewById(R.id.tvPoints)
